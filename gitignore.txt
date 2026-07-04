@@ -1,0 +1,23 @@
+# Dataset
+plantvillage dataset/
+data/
+dataset/
+
+# Trained models
+*.h5
+
+# Virtual environment
+myenv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
